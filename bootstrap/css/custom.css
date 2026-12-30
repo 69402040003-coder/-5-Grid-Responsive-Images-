@@ -1,0 +1,70 @@
+:root {
+  --brand: #6b4226;
+  --brand-hover: #56341d;
+  --brand-dark: #4a2c18;
+  --brand-text: var(--brand);
+}
+
+[data-bs-theme="dark"] {
+  --brand-text: #d6a982;
+}
+
+.bg-brand {
+  background-color: var(--brand) !important;
+}
+
+.bg-brand-dark {
+  background-color: var(--brand-dark) !important;
+}
+
+.text-brand {
+  color: var(--brand-text) !important;
+}
+
+.btn-brand {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--brand);
+  --bs-btn-border-color: var(--brand);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--brand-hover);
+  --bs-btn-hover-border-color: var(--brand-hover);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--brand-dark);
+  --bs-btn-active-border-color: var(--brand-dark);
+  --bs-btn-focus-shadow-rgb: 107, 66, 38;
+}
+
+.btn-outline-brand {
+  --bs-btn-color: var(--brand);
+  --bs-btn-border-color: var(--brand);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--brand);
+  --bs-btn-hover-border-color: var(--brand);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--brand-dark);
+  --bs-btn-active-border-color: var(--brand-dark);
+  --bs-btn-focus-shadow-rgb: 107, 66, 38;
+}
+
+[data-bs-theme="dark"] .btn-outline-brand {
+  --bs-btn-color: var(--brand-text);
+  --bs-btn-border-color: var(--brand-text);
+}
+
+.navbar .nav-link,
+.btn {
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar .nav-link {
+  justify-content: flex-start;
+}
+
+.card-img-top {
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}

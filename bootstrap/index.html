@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ร้านขายกระเป๋าสานชุมชนท่าแจง งานจักสานทำมือ (Bootstrap 5)">
+  <title>กระเป๋าสานชุมชนท่าแจง (Bootstrap 5)</title>
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="bg-body-tertiary">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-brand sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">กระเป๋าสานชุมชนท่าแจง</a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#mainMenu"
+              aria-controls="mainMenu" aria-expanded="false" aria-label="เปิดเมนู">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">หน้าแรก</a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#products">สินค้า</a></li>
+          <li class="nav-item"><a class="nav-link" href="#order">สั่งซื้อ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">ติดต่อเรา</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <section class="p-4 p-md-5 mb-4 rounded-4 text-white bg-brand">
+      <h1 class="h3 fw-bold">กระเป๋าสาน งานฝีมือจากชุมชน</h1>
+      <p class="mb-3 col-lg-8">สัมผัสเสน่ห์งานจักสาน handmade สวยงาม มีเอกลักษณ์ สั่งครบ 500 บาทส่งฟรี</p>
+      <a href="#products" class="btn btn-light btn-lg fw-semibold">เลือกกระเป๋าสาน</a>
+    </section>
+
+    <h2 id="products" class="h5 mb-3">เลือกชมสินค้า</h2>
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3">
+      <div class="col">
+        <article class="card h-100">
+          <img src="images/bag1-400.jpg"
+               srcset="images/bag1-400.jpg 400w, images/bag1-800.jpg 800w"
+               sizes="(min-width: 992px) 25vw, (min-width: 768px) 33vw, 50vw"
+               class="card-img-top" width="400" height="300" alt="กระเป๋าสานทรงถือ">
+          <div class="card-body p-2 d-flex flex-column">
+            <h3 class="card-title h6">กระเป๋าสานทรงถือ</h3>
+            <p class="fw-bold text-brand mb-2">359 บาท</p>
+            <button type="button" class="btn btn-outline-brand w-100 mt-auto"
+                    data-bs-toggle="modal" data-bs-target="#productModal"
+                    data-title="กระเป๋าสานทรงถือ"
+                    data-price="359 บาท"
+                    data-desc="กระเป๋าสานดีไซน์สวยเหมาะสำหรับใช้ในชีวิตประจำวัน"
+                    data-img="images/bag1-800.jpg"
+                    data-img-alt="กระเป๋าสานทรงถือ">
+              ดูรายละเอียด
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="card h-100">
+          <img src="images/bag2-400.jpg"
+               srcset="images/bag2-400.jpg 400w, images/bag2-800.jpg 800w"
+               sizes="(min-width: 992px) 25vw, (min-width: 768px) 33vw, 50vw"
+               class="card-img-top" width="400" height="300" alt="กระเป๋าสานแฟชั่น">
+          <div class="card-body p-2 d-flex flex-column">
+            <h3 class="card-title h6">กระเป๋าสานแฟชั่น</h3>
+            <p class="fw-bold text-brand mb-2">490 บาท</p>
+            <button type="button" class="btn btn-outline-brand w-100 mt-auto"
+                    data-bs-toggle="modal" data-bs-target="#productModal"
+                    data-title="กระเป๋าสานแฟชั่น"
+                    data-price="490 บาท"
+                    data-desc="กระเป๋าสานลวดลายเป็นเอกลักษณ์เหมาะสำหรับวันพักผ่อนและท่องเที่ยว"
+                    data-img="images/bag2-800.jpg"
+                    data-img-alt="กระเป๋าสานแฟชั่น">
+              ดูรายละเอียด
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="card h-100">
+          <img src="images/bag3-400.jpg"
+               srcset="images/bag3-400.jpg 400w, images/bag3-800.jpg 800w"
+               sizes="(min-width: 992px) 25vw, (min-width: 768px) 33vw, 50vw"
+               class="card-img-top" width="400" height="300" alt="กระเป๋าสานอเนกประสงค์">
+          <div class="card-body p-2 d-flex flex-column">
+            <h3 class="card-title h6">กระเป๋าสานอเนกประสงค์</h3>
+            <p class="fw-bold text-brand mb-2">390 บาท</p>
+            <button type="button" class="btn btn-outline-brand w-100 mt-auto"
+                    data-bs-toggle="modal" data-bs-target="#productModal"
+                    data-title="กระเป๋าสานอเนกประสงค์"
+                    data-price="390 บาท"
+                    data-desc="กระเป๋าสานสำหรับใส่ของใช้ดีไซน์เรียบง่ายและใช้งานสะดวก"
+                    data-img="images/bag3-800.jpg"
+                    data-img-alt="กระเป๋าสานอเนกประสงค์">
+              ดูรายละเอียด
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="card h-100">
+          <img src="images/bag4-400.jpg"
+               srcset="images/bag4-400.jpg 400w, images/bag4-800.jpg 800w"
+               sizes="(min-width: 992px) 25vw, (min-width: 768px) 33vw, 50vw"
+               class="card-img-top" width="400" height="300" alt="กระเป๋าสานใส่เหรียญ">
+          <div class="card-body p-2 d-flex flex-column">
+            <h3 class="card-title h6">กระเป๋าสานใส่เหรียญ</h3>
+            <p class="fw-bold text-brand mb-2">159 บาท</p>
+            <button type="button" class="btn btn-outline-brand w-100 mt-auto"
+                    data-bs-toggle="modal" data-bs-target="#productModal"
+                    data-title="กระเป๋าสานใส่เหรียญ"
+                    data-price="159 บาท"
+                    data-desc="กระเป๋าสานสำหรับใส่เหรียญดีไซน์เรียบง่ายสะดวกในการพกพา"
+                    data-img="images/bag4-800.jpg"
+                    data-img-alt="กระเป๋าสานใส่เหรียญ">
+              ดูรายละเอียด
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="card h-100">
+          <img src="images/bag5-400.jpg"
+               srcset="images/bag5-400.jpg 400w, images/bag5-800.jpg 800w"
+               sizes="(min-width: 992px) 25vw, (min-width: 768px) 33vw, 50vw"
+               class="card-img-top" width="400" height="300" alt="กระเป๋าสานแต่งระบายลูกไม้สไตล์วินเทจ">
+          <div class="card-body p-2 d-flex flex-column">
+            <h3 class="card-title h6">กระเป๋าสานแต่งระบายลูกไม้สไตล์วินเทจ</h3>
+            <p class="fw-bold text-brand mb-2">490 บาท</p>
+            <button type="button" class="btn btn-outline-brand w-100 mt-auto"
+                    data-bs-toggle="modal" data-bs-target="#productModal"
+                    data-title="กระเป๋าสานแต่งระบายลูกไม้สไตล์วินเทจ"
+                    data-price="490 บาท"
+                    data-desc="กระเป๋าสานไปทะเล แต่งขอบลูกไม้สีขาว กระดุมมุก/ครีม สไตล์เกาหลี"
+                    data-img="images/bag5-800.jpg"
+                    data-img-alt="กระเป๋าสานแต่งระบายลูกไม้สไตล์วินเทจ">
+              ดูรายละเอียด
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="card h-100">
+          <img src="images/bag6-400.jpg"
+               srcset="images/bag6-400.jpg 400w, images/bag6-800.jpg 800w"
+               sizes="(min-width: 992px) 25vw, (min-width: 768px) 33vw, 50vw"
+               class="card-img-top" width="400" height="300" alt="กระเป๋าสานทรงถุงจีบ กระดุมไม้">
+          <div class="card-body p-2 d-flex flex-column">
+            <h3 class="card-title h6">กระเป๋าสานทรงถุงจีบ กระดุมไม้</h3>
+            <p class="fw-bold text-brand mb-2">450 บาท</p>
+            <button type="button" class="btn btn-outline-brand w-100 mt-auto"
+                    data-bs-toggle="modal" data-bs-target="#productModal"
+                    data-title="กระเป๋าสานทรงถุงจีบ กระดุมไม้"
+                    data-price="450 บาท"
+                    data-desc="กระเป๋าสานทรงถังมินิมอล หูเกลียว แต่งกระดุมไม้"
+                    data-img="images/bag6-800.jpg"
+                    data-img-alt="กระเป๋าสานทรงถุงจีบ กระดุมไม้">
+              ดูรายละเอียด
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <section id="order" class="card mt-4">
+      <div class="card-body p-3 p-md-4">
+        <h2 class="h5 mb-3">สั่งซื้อด่วน</h2>
+        <form id="orderForm" novalidate>
+          <div class="row g-3">
+            <div class="col-12 col-md-6">
+              <label for="fullname" class="form-label">ชื่อ-นามสกุล</label>
+              <input id="fullname" name="fullname" type="text" class="form-control"
+                     autocomplete="name" required>
+              <div class="invalid-feedback">กรุณากรอกชื่อ-นามสกุล</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="phone" class="form-label">เบอร์โทรศัพท์</label>
+              <input id="phone" name="phone" type="tel" class="form-control"
+                     inputmode="tel" autocomplete="tel-national" pattern="0[0-9]{8,9}"
+                     aria-describedby="phoneHelp" required>
+              <div id="phoneHelp" class="form-text">ตัวเลข 9-10 หลัก ขึ้นต้นด้วย 0</div>
+              <div class="invalid-feedback">เบอร์โทรศัพท์ขึ้นต้นด้วย 0 และมี 9-10 หลัก</div>
+            </div>
+
+            <div class="col-12 col-md-8">
+              <label for="product" class="form-label">สินค้า</label>
+              <select id="product" name="product" class="form-select" required>
+                <option value="">-- เลือกสินค้า --</option>
+                <option value="1">กระเป๋าสานทรงถือ (359 บาท)</option>
+                <option value="2">กระเป๋าสานแฟชั่น (490 บาท)</option>
+                <option value="3">กระเป๋าสานอเนกประสงค์ (390 บาท)</option>
+                <option value="4">กระเป๋าสานใส่เหรียญ (159 บาท)</option>
+                <option value="5">กระเป๋าสานแต่งระบายลูกไม้สไตล์วินเทจ (490 บาท)</option>
+                <option value="6">กระเป๋าสานทรงถุงจีบ กระดุมไม้ (450 บาท)</option>
+              </select>
+              <div class="invalid-feedback">กรุณาเลือกสินค้า</div>
+            </div>
+
+            <div class="col-12 col-md-4">
+              <label for="qty" class="form-label">จำนวน</label>
+              <input id="qty" name="qty" type="number" class="form-control"
+                     inputmode="numeric" min="1" max="20" value="1" required>
+              <div class="invalid-feedback">กรุณาระบุจำนวน 1-20</div>
+            </div>
+          </div>
+
+          <button class="btn btn-brand btn-lg w-100 mt-3" type="submit">ส่งคำสั่งซื้อ</button>
+          <p id="formResult" class="text-success fw-semibold mt-2 mb-0" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="bg-brand-dark text-white mt-4">
+    <div class="container py-3">
+      <div class="row g-2 align-items-center">
+        <div class="col-12 col-md-8">
+          <address class="mb-0">
+            ชุมชนบ้านท่าแจง หมู่ที่ 6 ตำบลหนองกุ่ม อำเภอบ่อพลอย จังหวัดกาญจนบุรี<br>
+            โทร <a href="tel:0977899999" class="link-light">097-789-9999</a> ·
+            <a href="https://maps.google.com/?q=14.200063,99.445484" class="link-light">ดูแผนที่ร้าน</a>
+          </address>
+        </div>
+        <div class="col-12 col-md-4 text-md-end">
+          <small>&copy; 2569 ร้านขายกระเป๋าสานชุมชนท่าแจง</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="productModal" tabindex="-1"
+       aria-labelledby="productModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-fullscreen-sm-down">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="productModalLabel">กระเป๋าสานทรงถือ</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="ปิด"></button>
+        </div>
+        <div class="modal-body">
+          <img id="productModalImg" src="images/bag1-800.jpg"
+               class="img-fluid rounded mb-3 card-img-top"
+               width="800" height="600" alt="กระเป๋าสานทรงถือ">
+          <p id="productModalDesc" class="mb-2">กระเป๋าสานดีไซน์สวยเหมาะสำหรับใช้ในชีวิตประจำวัน</p>
+          <p id="productModalPrice" class="fw-bold text-brand mb-0">359 บาท</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">ปิด</button>
+          <a href="#order" class="btn btn-brand" data-bs-dismiss="modal">สั่งซื้อสินค้านี้</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
